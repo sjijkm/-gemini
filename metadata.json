@@ -1,0 +1,7 @@
+{
+  "name": "Copy of 绿卫士 - 智能大棚管理系统",
+  "description": "专为软件工程毕业设计打造的智能大棚管理系统。具备实时环境监测、硬件远程控制、特定省份（山东、河南、陕西）菜价分析以及基于 Gemini 模型的 AI 农业专家顾问功能。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
